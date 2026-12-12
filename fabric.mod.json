@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "arkanixx",
+  "version": "${version}",
+  "name": "Arkanixx",
+  "description": "Visual build",
+  "authors": ["dj"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.arkanixx.ArkanixxClient"]
+  },
+  "mixins": ["arkanixx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  }
+}
